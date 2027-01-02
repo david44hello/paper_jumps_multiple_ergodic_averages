@@ -1,0 +1,34 @@
+{
+  "challenge_module": "JumpsMultipleErgodicChallenge",
+  "solution_module": "JumpsMultipleErgodicSolution",
+  "definition_names": [],
+  "theorem_names": [
+    "JumpsMultipleErgodic.BoxTwoFaces.two_faces_inequality",
+    "JumpsMultipleErgodic.BoxTwoFaces.gammaBoxPow_nonneg",
+    "JumpsMultipleErgodic.BoxTwoFaces.interval_mean_l2_bound",
+    "JumpsMultipleErgodic.BoxTwoFaces.be_theorem_6_base",
+    "JumpsMultipleErgodic.BoxTwoFaces.intro_thm_box",
+    "JumpsMultipleErgodic.BoxSymmetric.gammaBox_perm",
+    "JumpsMultipleErgodic.BoxSymmetric.gammaBox_inv",
+    "JumpsMultipleErgodic.BoxSymmetric.gammaBox_dyadic_antitone",
+    "JumpsMultipleErgodic.BoxSymmetric.be_theorem_5_equiv",
+    "JumpsMultipleErgodic.MarkovReversible.ct_theorem_1",
+    "JumpsMultipleErgodic.MarkovForm.ct_theorem_2",
+    "JumpsMultipleErgodic.MarkovForm.ct_theorem_2_normal",
+    "JumpsMultipleErgodic.MarkovCounterex.proj_plus_nilpotent_numericalRange",
+    "JumpsMultipleErgodic.MarkovCounterex.no_weak_maximal_of_oscillation",
+    "JumpsMultipleErgodic.MarkovDigits.dirichletMean_bounds",
+    "JumpsMultipleErgodic.MarkovDigits.exists_digitStep_markovOp",
+    "JumpsMultipleErgodic.MarkovDigits.ct_theorem_4_core",
+    "JumpsMultipleErgodic.MarkovDigits.ct_theorem_5_recurrence",
+    "JumpsMultipleErgodic.MarkovJumps.martingale_jump_l2_direct",
+    "JumpsMultipleErgodic.MarkovJumps.ct_theorem_7_reversible",
+    "JumpsMultipleErgodic.MarkovJumps.ct_theorem_7_form",
+    "JumpsMultipleErgodic.MarkovJumps.intro_thm_markov"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

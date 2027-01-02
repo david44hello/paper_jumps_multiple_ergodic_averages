@@ -1,0 +1,58 @@
+paper_label	section	title	status	lean_declaration	lean_file	notes
+Theorem 1.1	1	L^q jump moment bound up to horizon H for k >= 3 commuting maps	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 1.2	1	Global L^q jump moment bound (q^4 log(2q)) for k = 2 commuting maps	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 1.3	1	Spatial L^u r-variation bound for k >= 3 maps with unbounded L^{p_i} functions	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 1.4	1	Almost sure convergence to 0 and finite quadratic variation from summable two-box products	PROVED	JumpsMultipleErgodic.BoxTwoFaces.intro_thm_box	JumpsMultipleErgodic/Proofs/BoxTwoFaces.lean	Unconditional; 3 standard axioms
+Theorem 1.5	1	Almost sure and L^2 convergence, maximal bound, and J_2 jump bound for commuting reversible Markov products	PROVED_GIVEN	JumpsMultipleErgodic.MarkovJumps.intro_thm_markov	JumpsMultipleErgodic/Proofs/MarkovJumps.lean	Given published classical inputs RotaInput and MartingaleMaxVarInput; direct first-principles martingale jump proof; 3 standard axioms
+Theorem 3.1	3	Fourth-power moment growth of global jumps for two commuting maps	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 4.1	4	Adjoint-square jump moment bound for k >= 3 commuting maps on finite time sets	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 4.2	4	Local menu jump moment bound for k >= 3 commuting maps	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 4.3	4	Uniform spatial L^u r-variation on windows for bounded observations	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 5.1	5	Sharper jump moment bound with lag-cut density	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 5.2	5	Weighted jump sum bound over all positive integer times	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 5.3	5	Separated time-window jump bound	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 5.4	5	Lag-information bound for multiple ergodic averages	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 5.5	5	Price-of-windows estimate	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Lemma 6.1	6	Positivity lemma for separated time windows on triples	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 6.2	6	Directional window estimate for triples	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Lemma 6.3	6	Directional price lemma for triples	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 6.4	6	Directional jump count for triples	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 6.5	6	Row-layer estimate for triples	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 6.6	6	Scalar-row estimate for triples	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 7.1	7	Holder-exponent jump bound for unbounded observations	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 7.2	7	Slice-window norm variation bound for unbounded observations	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 8.1	8	Information-row estimate for multiple averages	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 8.2	8	Sharp information-row estimate	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 8.3	8	Aligned-row estimate	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 8.4	8	Cube-row box-norm estimate	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 8.5 (equivalence)	8	Finite equivalence c_k Gamma_L <= beta_L <= C_k Gamma_L	PROVED	JumpsMultipleErgodic.BoxSymmetric.be_theorem_5_equiv	JumpsMultipleErgodic/Proofs/BoxSymmetric.lean	Unconditional; 3 standard axioms
+Theorem 8.5 (dyadic monotonicity)	8	Dyadic antitone monotonicity Gamma_{2^{n+1}} <= Gamma_{2^n}	PROVED	JumpsMultipleErgodic.BoxSymmetric.gammaBox_dyadic_antitone	JumpsMultipleErgodic/Proofs/BoxSymmetric.lean	Unconditional; 3 standard axioms
+Theorem 8.5 (permutation invariance)	8	Permutation invariance of Gamma_L	PROVED	JumpsMultipleErgodic.BoxSymmetric.gammaBox_perm	JumpsMultipleErgodic/Proofs/BoxSymmetric.lean	Unconditional; 3 standard axioms
+Theorem 8.5 (direction inversion)	8	Direction-inversion invariance of Gamma_L	PROVED	JumpsMultipleErgodic.BoxSymmetric.gammaBox_inv	JumpsMultipleErgodic/Proofs/BoxSymmetric.lean	Unconditional; 3 standard axioms
+Theorem 8.6 (two-faces inequality)	8	Finite-cube two-faces Cauchy-Schwarz inequality on Fin r	PROVED	JumpsMultipleErgodic.BoxTwoFaces.two_faces_inequality	JumpsMultipleErgodic/Proofs/BoxTwoFaces.lean	Unconditional; 3 standard axioms
+Theorem 8.6 (box power nonnegativity)	8	Nonnegativity of Gamma_L^{2^k} via orbit cube box power	PROVED	JumpsMultipleErgodic.BoxTwoFaces.gammaBoxPow_nonneg	JumpsMultipleErgodic/Proofs/BoxTwoFaces.lean	Unconditional; 3 standard axioms
+Theorem 8.6 (sharp-interval bound)	8	Sharp-interval dyadic polynomial L^2 decomposition	PROVED	JumpsMultipleErgodic.BoxTwoFaces.interval_mean_l2_bound	JumpsMultipleErgodic/Proofs/BoxTwoFaces.lean	Unconditional; 3 standard axioms
+Theorem 8.6 (base system Y = X)	8	Quantitative dyadic quadratic variation bound from products of two finite box norms	PROVED	JumpsMultipleErgodic.BoxTwoFaces.be_theorem_6_base	JumpsMultipleErgodic/Proofs/BoxTwoFaces.lean	Unconditional on base system Y = X; fibered disintegration Y -> X and Bernoulli counterexample not yet formalized; 3 standard axioms
+Theorem 8.7	8	Mixing-box quadratic variation corollary	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 9.1	9	Single-grid arbitrary-word estimate	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 9.2	9	Global grid arbitrary-word estimate	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 9.3	9	Transferred grid estimate	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 10.1	10	Stationary rectangle coupling theorem	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 10.2	10	Band-law theorem	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 10.3	10	Cluster theorem	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 10.4	10	Exact rectangle test	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 10.5	10	Fixed-law test	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 10.6	10	Order-gap theorem	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 11.1	11	Maximal, r-variation, a.e., and L^2 convergence for commuting reversible Markov products	PROVED_GIVEN	JumpsMultipleErgodic.MarkovReversible.ct_theorem_1	JumpsMultipleErgodic/Proofs/MarkovReversible.lean	Given published classical inputs RotaInput and MartingaleMaxVarInput; 3 standard axioms
+Theorem 11.2 (form bound)	11	Extension to non-reversible commuting Markov operators under quadratic form bound	PROVED_GIVEN	JumpsMultipleErgodic.MarkovForm.ct_theorem_2	JumpsMultipleErgodic/Proofs/MarkovForm.lean	Given RotaInput and MartingaleMaxVarInput; 3 standard axioms
+Theorem 11.2 (normal angle)	11	Specialization of Theorem 11.2 to normal operators with Stolz spectral angle	PROVED_GIVEN	JumpsMultipleErgodic.MarkovForm.ct_theorem_2_normal	JumpsMultipleErgodic/Proofs/MarkovForm.lean	Given RotaInput and MartingaleMaxVarInput; 3 standard axioms
+Theorem 11.3 (numerical range)	11	Numerical range of projection plus square-zero nilpotent in conv({1} U {|w| <= 1/2})	PROVED	JumpsMultipleErgodic.MarkovCounterex.proj_plus_nilpotent_numericalRange	JumpsMultipleErgodic/Proofs/MarkovCounterex.lean	Unconditional; 3 standard axioms
+Theorem 11.3 (weak-type failure)	11	Failure of weak-type maximal inequality from small-measure oscillation families	PROVED	JumpsMultipleErgodic.MarkovCounterex.no_weak_maximal_of_oscillation	JumpsMultipleErgodic/Proofs/MarkovCounterex.lean	Unconditional; concrete ergodic oscillation realization not yet formalized; 3 standard axioms
+Theorem 11.4 (Dirichlet mean)	11	Dirichlet mean bounds -1/2 <= a_b(t) <= 1	PROVED	JumpsMultipleErgodic.MarkovDigits.dirichletMean_bounds	JumpsMultipleErgodic/Proofs/MarkovDigits.lean	Unconditional; 3 standard axioms
+Theorem 11.4 (digit-step Markov realization)	11	Finite-Fourier realization of symmetric digit step as reversible Markov operator	PROVED	JumpsMultipleErgodic.MarkovDigits.exists_digitStep_markovOp	JumpsMultipleErgodic/Proofs/MarkovDigits.lean	Unconditional; 3 standard axioms
+Theorem 11.4 (tail-product convergence and variation)	11	Convergence, r-variation, and J_2 jump bounds for commuting digit-block tail products	PROVED_GIVEN	JumpsMultipleErgodic.MarkovDigits.ct_theorem_4_core	JumpsMultipleErgodic/Proofs/MarkovDigits.lean	Given RotaInput and MartingaleMaxVarInput; 3 standard axioms
+Theorem 11.5 (algebraic core)	11	Backward telescoping recurrence for non-autonomous operator products	PROVED	JumpsMultipleErgodic.MarkovDigits.ct_theorem_5_recurrence	JumpsMultipleErgodic/Proofs/MarkovDigits.lean	Unconditional algebraic recurrence; full digit-shift application not yet formalized; 3 standard axioms
+Theorem 11.6	11	Dense-time Markov product theorem	NOT_FORMALIZED	-	-	Not yet formalized in this partial release
+Theorem 11.7 (direct martingale jump bound)	11	Direct first-principles L^2 martingale jump bound J_2 <= 2 ||Z||_2	PROVED	JumpsMultipleErgodic.MarkovJumps.martingale_jump_l2_direct	JumpsMultipleErgodic/Proofs/MarkovJumps.lean	Unconditional; replaces Bourgain external axiom; 3 standard axioms
+Theorem 11.7 (reversible)	11	L^2 jump seminorm bound for commuting reversible Markov products	PROVED_GIVEN	JumpsMultipleErgodic.MarkovJumps.ct_theorem_7_reversible	JumpsMultipleErgodic/Proofs/MarkovJumps.lean	Given RotaInput only; 3 standard axioms
+Theorem 11.7 (form bound)	11	L^2 jump seminorm bound for commuting form-bounded Markov products	PROVED_GIVEN	JumpsMultipleErgodic.MarkovJumps.ct_theorem_7_form	JumpsMultipleErgodic/Proofs/MarkovJumps.lean	Given RotaInput only; 3 standard axioms
